@@ -1,0 +1,399 @@
+.main-info {
+    justify-content: space-evenly;
+    direction: rtl;
+    padding: 10px;
+    margin: 0 auto 5rem auto;
+    width: auto;
+    display: flex;
+    scroll-margin-top: 3rem;
+}
+
+.main-careers {
+    display: grid;
+    justify-content: center;
+    width: 100%;
+    height: 30rem;
+    direction: ltr;
+}
+
+.main-careers>.main-title {
+    text-align: center;
+    font-size: 2.7rem;
+    margin: 5px 0 50px;
+}
+
+.careerOptions>a {
+    line-height: 1rem;
+    height: 8rem;
+    max-width: 10rem;
+    text-align: center;
+    text-decoration: none;
+}
+
+.careerOptions>a:visited {
+    color: black;
+}
+
+.careerOptions {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    display: grid;
+    gap: 20px;
+    margin: 0;
+    animation: fadeInSlideUp 1s ease-in-out forwards;
+    opacity: 0;
+    direction: rtl;
+}
+
+.careerOptions.show {
+    opacity: 1.0;
+    transform: translateY(0);
+}
+
+.career-logo>img:hover {
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.logo-underline {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    width: 40px;
+    text-align: center;
+    margin: auto auto;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.ethical-hacking>.logo-underline {
+    border-bottom: 5px solid #4ac694;
+}
+
+.system-administartion>.logo-underline {
+    border-bottom: 5px solid #a3b6cc;
+}
+
+.full-stack>.logo-underline {
+    border-bottom: 5px solid #9da6e9;
+}
+
+.ios-andorid>.logo-underline {
+    border-bottom: 5px solid #8e8e93;
+}
+
+.qa-automation>.logo-underline {
+    border-bottom: 5px solid #316cff;
+}
+
+.seo>.logo-underline {
+    border-bottom: 5px solid #3a5998;
+}
+
+.ui-ux>.logo-underline {
+    border-bottom: 5px solid #f9cf58;
+}
+
+.embedded>.logo-underline {
+    border-bottom: 5px solid #475f8e;
+}
+
+.career-text {
+    align-content: center;
+    font-size: 0.9rem;
+    max-width: 130px;
+}
+
+.contact {
+    background: linear-gradient(155deg, #154b9c, #213b7f);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 22rem;
+    align-items: center;
+    justify-content: center;
+    height: 30rem;
+    min-width: 19rem;
+    margin-top: 7rem;
+}
+
+.contact-title {
+    color: white;
+    font-size: 1.8rem;
+    margin-left: 40px;
+    margin-top: -35px;
+
+}
+
+.user-information {
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 280px;
+    margin-left: auto;
+    width: calc(100% - 2.2rem);
+    gap: 5px;
+    margin-top: -20px;
+}
+
+.user-name,
+.user-tel,
+.user-mail {
+    background: white;
+    width: 15rem;
+    height: 4rem;
+    direction: rtl;
+    margin: 12px 0 0 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.user-mail>input,
+.user-name>input,
+.user-tel>input {
+    border: none;
+    text-align: right;
+    height: 100%;
+    width: 100%;
+    padding: 0 10px;
+    outline: none;
+    direction: rtl;
+}
+
+.user-title {
+    padding: 0 15px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    width: 40%;
+    white-space: nowrap;
+    border-left: 3px solid darkblue;
+    height: 1.3rem;
+    display: flex;
+    align-items: center;
+}
+
+.contact-checkbox {
+    display: flex;
+    margin-right: 10px;
+}
+
+.checkbox-text {
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.privacy-policy {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.8rem;
+    align-items: center;
+    width: 100%;
+    direction: ltr;
+}
+
+.privacy-policy>a {
+    color: white;
+    text-align: center;
+    direction: ltr;
+    width: fit-content;
+}
+
+.privacy-policy>a:hover {
+    text-decoration: underline;
+}
+
+.contact-button {
+    margin: 0 auto;
+    height: auto;
+    width: 15rem;
+    background-color: antiquewhite;
+    padding: 1px 1px;
+}
+
+.submit-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid lightblue;
+    height: 100%;
+    width: 100%;
+    font-size: 2.3rem;
+}
+
+.error-placeholder::placeholder {
+    color: red
+}
+
+@media (min-width: 926px) {
+    .careerOptions-reponsive {
+        display: none;
+    }
+}
+
+@media(max-width:925px) {
+    .contact {
+        display: none;
+    }
+
+    .careerOptions {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        width: 100%;
+        max-width: 75rem;
+        height: 100%;
+        padding: 5rem 0rem;
+        direction: rtl;
+    }
+
+    .career-text {
+        display: flex;
+        align-content: center;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 0.9rem;
+        width: fit-content;
+        direction: rtl;
+    }
+
+    .careerOptions>a {
+        text-decoration: none;
+        direction: ltr;
+    }
+
+    .careerOptions-reponsive {
+        display: none;
+    }
+}
+
+/* career option max-width 450px */
+@media(max-width:450px) {
+    .main-careers {
+        height: 35rem;
+    }
+
+    .careerOptions {
+        display: none;
+    }
+
+    .careerOptions-ul>li:hover {
+        cursor: pointer;
+        opacity: 0.5;
+    }
+
+    .careerOptions-reponsive {
+        display: flex;
+        flex-direction: column;
+        direction: rtl;
+        gap: 1rem;
+        padding: 0 1rem;
+        width: 100%;
+        margin: auto;
+    }
+
+    .logo-underline-mobile {
+        border-radius: 60px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+        height: 35px;
+    }
+
+    .ethical-hacking>.logo-underline-mobile {
+        border-left: 4px solid #4ac694;
+    }
+
+    .system-administartion>.logo-underline-mobile {
+        border-left: 4px solid #a3b6cc;
+    }
+
+    .full-stack>.logo-underline-mobile {
+        border-left: 4px solid #9da6e9;
+    }
+
+    .ios-andorid>.logo-underline-mobile {
+        border-left: 4px solid #8e8e93;
+    }
+
+    .qa-automation>.logo-underline-mobile {
+        border-left: 4px solid #316cff;
+    }
+
+    .seo>.logo-underline-mobile {
+        border-left: 4px solid #3a5998;
+    }
+
+    .ui-ux>.logo-underline-mobile {
+        border-left: 4px solid #f9cf58;
+    }
+
+    .embedded>.logo-underline-mobile {
+        border-left: 4px solid #475f8e;
+    }
+
+    .career-logo-mobile>img {
+        height: 2.5rem;
+    }
+
+    .careerOptions-ul {
+        list-style: none;
+        margin: 0 -25px 0 -25px;
+        padding: 0;
+    }
+
+    .careerOptions-ul>li {
+        border-top: 1px solid #80808075;
+        width: 100%;
+        margin-bottom: 5px;
+        border-bottom: 1px solid #80808075;
+        display: flex;
+        justify-content: space-between;
+        justify-items: center;
+        text-align: center;
+    }
+
+    .careerOptions-ul>li>a {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        text-decoration: none;
+        color: black;
+    }
+
+    .careerOptions-ul>li>i {
+        font-size: 15px;
+        display: flex;
+        align-content: center;
+        align-items: center;
+        transform: rotate(90deg);
+    }
+
+    .main-careers>.main-title {
+        text-align: center;
+        font-size: 2.7rem;
+        margin: 20px 0;
+    }
+
+    .career-text-mobile {
+        font-size: 0.9rem;
+    }
+}
+
+/* carrer options aniamation */
+@keyframes fadeInSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        margin: -90px 0 0 0;
+    }
+}

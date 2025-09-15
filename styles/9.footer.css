@@ -1,0 +1,101 @@
+/* footer */
+.footer {
+    background: linear-gradient(155deg, #154b9c, #213b7f);
+    direction: rtl;
+    height: 30vh;
+    width: 100%;
+    padding: 15px;
+}
+
+.footer-contact-title {
+    font-size: 1.2rem;
+    text-align: center;
+    color: white;
+    padding: 5px;
+}
+
+.footer-contact>.footer-user-information {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 25px;
+    align-items: end;
+}
+
+.footer-contact-button {
+    width: 15rem;
+    height: 4rem;
+    background-color: antiquewhite;
+    padding: 1px 1px;
+}
+
+.footer-contact-checkbox {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+.footer-privacy-policy {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 0.8rem;
+    align-items: center;
+    width: 100%;
+    direction: ltr;
+    margin-top: 20px;
+}
+
+.footer-privacy-policy>a {
+    color: white;
+    text-align: center;
+    direction: ltr;
+    width: fit-content;
+}
+
+@media(max-width:925px) {
+    .user-title{
+        width: 15%;
+    }
+    .footer-contact>.footer-user-information {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 25px;
+        align-items: center;
+    }
+
+    .footer-checkbox-text {
+        color: white;
+        font-size: 0.8rem;
+    }
+
+    .footer {
+        background: linear-gradient(155deg, #154b9c, #213b7f);
+        direction: rtl;
+        height: 70vh;
+        width: 100%;
+    }
+
+    .user-name,
+    .user-tel,
+    .user-mail {
+        background: white;
+        width: 70%;
+        height: 4rem;
+        direction: rtl;
+        margin: 12px 0 0 0;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+    }
+}
+
+@media (min-width:926px) {
+    .footer-checkbox-text {
+        color: white;
+        font-size: 0.8rem;
+        font-weight: bold;
+    }
+}

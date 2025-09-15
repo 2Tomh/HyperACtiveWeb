@@ -1,0 +1,212 @@
+.How-it-Works {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAAP1AQMAAAAEpdAkAAAABlBMVEXt8vXp8PMayv0PAAADk0lEQVR42u3UMQHAIAADsH77UICQyZoHlOEEKVjY2SMRkaxyecpllMssl7dcvnI55bLLxYMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9KAHPehBD3rQgx70oAc96EEPetCDHvSgBz3oQQ960IMe9OA/FyeQ9QbLaxohAAAAAElFTkSuQmCC);
+    width: 100%;
+    padding: 80px 15px;
+    scroll-margin-top: 4rem;
+}
+
+.How-it-Works>h6 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin: auto;
+    margin-bottom: auto;
+    margin-bottom: 1.2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.explanation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas:
+        'diagnosis training-course'
+        'placement-process new-career';
+    direction: rtl;
+}
+
+.diagnosis,
+.training-course,
+.placement-process,
+.new-career {
+    position: relative;
+    padding: 20px;
+    width: 550px;
+    height: 550px;
+}
+
+.diagnosis {
+    grid-area: diagnosis;
+    background-color: #0598a8;
+}
+
+.rotate-square-diagnosis {
+    background-color: #0598a8;
+    height: 30px;
+    width: 40px;
+    rotate: 45deg;
+    position: absolute;
+    top: 50px;
+    left: -15px;
+    z-index: 1;
+}
+
+.training-course {
+    grid-area: training-course;
+    background-color: #39a4dc;
+}
+
+.rotate-square-training-course {
+    background-color: #39a4dc;
+    height: 30px;
+    width: 40px;
+    rotate: 45deg;
+    position: absolute;
+    left: 30px;
+    z-index: 1;
+    bottom: -10px;
+}
+
+.new-career {
+    grid-area: new-career;
+    background-color: #06f;
+}
+
+.placement-process {
+    grid-area: placement-process;
+    background-color: #213b7f;
+}
+
+.rotate-square-placement-process {
+    background-color: #06f;
+    height: 30px;
+    width: 40px;
+    rotate: 45deg;
+    position: absolute;
+    left: -25px;
+    z-index: 1;
+    top: 20px;
+}
+
+.diagnosis>.diagnosis-Text,
+.training-course>.training-course-Text,
+.placement-process>.placement-process-Text,
+.new-career>.new-career-Text {
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    gap: 5px;
+    color: white;
+    padding: 0;
+    margin: 0;
+    text-align: right;
+}
+
+.diagnosis>.diagnosis-Text>ol {
+    list-style: hebrew;
+
+}
+
+.training-course-header>h1,
+.diagnosis-header>h1,
+.new-career-header>h1,
+.placement-process-header>h1 {
+    color: white;
+    font-size: 20px;
+    margin: 20px 10px 0 0;
+}
+
+.plus-Icon {
+    transition: transform 0.3s ease-in-out;
+}
+
+.responsive.open .plus-Icon {
+    transform: rotate(45deg);
+}
+
+@media (max-width: 1205px) {
+    .explanation {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 0.8rem;
+    }
+
+    .diagnosis,
+    .training-course,
+    .placement-process,
+    .new-career {
+        width: 90%;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .training-course-header>h1,
+    .diagnosis-header>h1,
+    .new-career-header>h1,
+    .placement-process-header>h1 {
+        color: white;
+        font-size: 20px;
+        display: flex;
+        justify-content: flex-start;
+        margin: auto;
+    }
+
+    .rotate-square-diagnosis,
+    .rotate-square-training-course,
+    .rotate-square-placement-process {
+        display: none;
+    }
+
+    .diagnosis>.diagnosis-Text,
+    .training-course>.training-course-Text,
+    .placement-process>.placement-process-Text,
+    .new-career>.new-career-Text {
+        display: none
+    }
+
+    .diagnosis-Text,
+    .training-course-Text,
+    .placement-process-Text,
+    .new-career-Text {
+        display: none;
+        transition: all 0.5s ease-in-out;
+    }
+
+    .responsive {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .plus-Icon i {
+        font-family: serif;
+        font-style: normal;
+        font-size: 30px;
+        line-height: 1.8rem;
+        padding: 20px;
+    }
+
+    .responsive.open+.diagnosis-Text,
+    .responsive.open+.training-course-Text,
+    .responsive.open+.placement-process-Text,
+    .responsive.open+.new-career-Text {
+        display: block;
+        animation: fadeIn 0.5s ease-in-out forwards;
+        max-height: 500px;
+        color: white;
+        z-index: 5;
+    }
+    
+}
+
+@media(min-width:1206px) {
+
+    .plus-Icon {
+        display: none;
+    }
+}

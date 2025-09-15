@@ -1,0 +1,49 @@
+/* Graduate */
+.Graduate {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    background-color: white;
+    scroll-margin-top: 4rem;
+}
+
+.Graduate>h4 {
+    margin: 3rem auto 25px;
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    font-size: 2rem;
+}
+
+.CompanyIcons {
+    justify-content: space-evenly;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 100%;
+    gap: 40px;
+}
+
+.CompanyIcons>img {
+    max-width: 100px;
+    margin: 22px;
+    height: fit-content;
+}
+
+@media(max-width:590px) {
+    .CompanyIcons {
+        width: 105%;
+        align-items: center;
+        height: 100%;
+        gap: 0;
+        flex-wrap: wrap;
+        display: flex;
+    }
+
+    .Graduate>h4 {
+        width: 100%;
+    }
+}

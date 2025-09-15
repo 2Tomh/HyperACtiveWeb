@@ -1,0 +1,157 @@
+.modal {
+    display: none;
+    height: 100vh;
+    width: 100%;
+    top: 0;
+    position: fixed;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+}
+
+.modal.visible {
+    display: flex;
+}
+
+.modal.closeModal .form-modal {
+    animation: slide-up 1s ease-in-out forwards;
+}
+
+.form-modal {
+    background-image: url('../images/modal-image/modal-img.jpg');
+    border-radius: 100%;
+    height: 600px;
+    width: 600px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin: auto;
+    animation: slide-right 1s ease-in-out forwards;
+}
+
+.modal-contact {
+    max-width: fit-content;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.modal-contact>h2 {
+    color: #0032a7;
+    ;
+    font-size: 2rem;
+    max-width: 70%;
+    display: flex;
+    margin: auto;
+    text-align: center;
+    direction: rtl;
+}
+
+.modal-user-information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 280px;
+    margin: auto;
+    gap: 30px;
+}
+
+.modal-user-name,
+.modal-user-tel,
+.modal-user-mail {
+    background: white;
+    width: 25rem;
+    height: 4.7rem;
+    direction: rtl;
+    display: flex;
+    align-items: center;
+    color: blueviolet;
+}
+
+.modal-user-name>input,
+.modal-user-tel>input,
+.modal-user-mail>input {
+    border: none;
+    text-align: right;
+    height: 100%;
+    width: 100%;
+    padding: 0 10px;
+    outline: none;
+    direction: rtl;
+}
+
+.modal-user-title {
+    padding: 0 15px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    width: 25%;
+}
+
+.modal-contact-checkbox>.checkbox-text {
+    color: darkblue;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+.modal-contact-checkbox{
+    direction: rtl;
+}
+.modal-contact-button {
+    margin: 0 auto;
+    height: 3rem;
+    width: 15rem;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.modal-submit-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    gap: 10px;
+    font-size: 25px;
+    direction: rtl;
+}
+
+.closeModal {
+    padding: 10px;
+    margin-top: 1.3rem;
+    font-size: 2rem;
+}
+
+.error-placeholder::placeholder {
+    color: red;
+    font-weight: bold;
+}
+
+@keyframes slide-right {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+@keyframes slide-up {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translatey(-100%);
+    }
+
+}
